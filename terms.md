@@ -4,10 +4,10 @@ permalink: /terms
 ---
 # Melati Terms of Use
 
-_Effective date: EFFECTIVE_DATE_
+_Effective date: 19 December 2026_
 
 These terms apply to your use of Melati ("the app"), a free sleep-sound mixer published by
-DEVELOPER_NAME ("we", "us"). By using the app you agree to them.
+İsmail Okan Karabulut ("we", "us"). By using the app you agree to them.
 
 ## 1. The app is free and provided "as is"
 
@@ -58,15 +58,15 @@ rules of your country of residence remain unaffected.
 
 ## 9. Contact
 
-DEVELOPER_NAME, CONTACT_EMAIL
+İsmail Okan Karabulut, [artokn7@gmail.com](mailto:artokn7@gmail.com)
 
 ---
 
 # Melati Kullanım Koşulları
 
-_Yürürlük tarihi: EFFECTIVE_DATE_
+_Yürürlük tarihi: 19 Aralık 2026_
 
-Bu koşullar, DEVELOPER_NAME ("biz") tarafından yayımlanan ücretsiz uyku sesi karıştırıcısı Melati'yi
+Bu koşullar, İsmail Okan Karabulut ("biz") tarafından yayımlanan ücretsiz uyku sesi karıştırıcısı Melati'yi
 ("uygulama") kullanımınız için geçerlidir. Uygulamayı kullanarak bunları kabul etmiş olursunuz.
 
 ## 1. Uygulama ücretsizdir ve "olduğu gibi" sunulur
@@ -120,4 +120,4 @@ kuralları saklıdır.
 
 ## 9. İletişim
 
-DEVELOPER_NAME, CONTACT_EMAIL
+İsmail Okan Karabulut, [artokn7@gmail.com](mailto:artokn7@gmail.com)

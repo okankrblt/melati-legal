@@ -4,9 +4,9 @@ permalink: /privacy
 ---
 # Melati Privacy Policy
 
-_Effective date: EFFECTIVE_DATE_
+_Effective date: 19 December 2026_
 
-Melati ("the app") is a free sleep-sound mixer for iOS and Android, published by DEVELOPER_NAME
+Melati ("the app") is a free sleep-sound mixer for iOS and Android, published by İsmail Okan Karabulut
 ("we", "us"). This policy explains what the app stores and sends. In short: no accounts, no ads, no
 tracking, and the only data that leaves your device is anonymous crash reports and anonymous usage
 statistics, which you can turn off at any time.
@@ -70,7 +70,7 @@ You may ask whether data about you is processed, request access, correction or e
 to processing. Because the data is anonymous and has no identifier, we cannot link any event or
 crash report to you, so we cannot locate or delete data for a specific person; turning the setting
 off stops all further sending. Data transfers to the USA (Sentry) rely on the provider's
-safeguards, such as standard contractual clauses. Questions or requests: CONTACT_EMAIL. You may also
+safeguards, such as standard contractual clauses. Questions or requests: [artokn7@gmail.com](mailto:artokn7@gmail.com). You may also
 complain to your local data protection authority (in Türkiye, the KVKK Board).
 
 ## Children
@@ -84,15 +84,15 @@ If we change how the app handles data, we will update this policy and its effect
 
 ## Contact
 
-DEVELOPER_NAME, CONTACT_EMAIL
+İsmail Okan Karabulut, [artokn7@gmail.com](mailto:artokn7@gmail.com)
 
 ---
 
 # Melati Gizlilik Politikası
 
-_Yürürlük tarihi: EFFECTIVE_DATE_
+_Yürürlük tarihi: 19 Aralık 2026_
 
-Melati ("uygulama"), iOS ve Android için ücretsiz bir uyku sesi karıştırıcısıdır ve DEVELOPER_NAME
+Melati ("uygulama"), iOS ve Android için ücretsiz bir uyku sesi karıştırıcısıdır ve İsmail Okan Karabulut
 ("biz") tarafından yayımlanır. Bu politika, uygulamanın neyi sakladığını ve neyi gönderdiğini
 açıklar. Kısaca: hesap, reklam ve izleme yoktur; cihazınızdan çıkan tek veri anonim çökme raporları
 ve anonim kullanım istatistikleridir ve bunları istediğiniz zaman kapatabilirsiniz.
@@ -157,7 +157,7 @@ Hakkınızda veri işlenip işlenmediğini sorabilir; erişim, düzeltme veya si
 işlemeye itiraz edebilirsiniz. Veriler anonim olduğu ve hiçbir tanımlayıcı içermediği için hiçbir
 olayı veya çökme raporunu sizinle ilişkilendiremeyiz; bu yüzden belirli bir kişiye ait veriyi bulup
 silemeyiz. Ayarı kapatmak sonraki tüm gönderimleri durdurur. ABD'ye (Sentry) aktarımlar, sağlayıcının
-güvencelerine (ör. standart sözleşme maddeleri) dayanır. Soru ve talepler: CONTACT_EMAIL. Ayrıca yerel
+güvencelerine (ör. standart sözleşme maddeleri) dayanır. Soru ve talepler: [artokn7@gmail.com](mailto:artokn7@gmail.com). Ayrıca yerel
 veri koruma otoritesine (Türkiye'de KVKK Kurulu) şikâyette bulunabilirsiniz.
 
 ## Çocuklar
@@ -171,5 +171,5 @@ Uygulamanın veri işleme biçimini değiştirirsek bu politikayı ve yürürlü
 
 ## İletişim
 
-DEVELOPER_NAME, CONTACT_EMAIL
+İsmail Okan Karabulut, [artokn7@gmail.com](mailto:artokn7@gmail.com)
 

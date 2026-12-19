@@ -10,4 +10,4 @@ A free sleep-sound mixer: rain, white noise, nature sounds and a sleep timer. No
 - [Privacy Policy](privacy) · [Terms of Use](terms)
 - [Gizlilik Politikası](privacy) · [Kullanım Koşulları](terms)
 
-Contact: CONTACT_EMAIL
+Contact: [artokn7@gmail.com](mailto:artokn7@gmail.com)
